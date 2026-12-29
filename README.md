@@ -25,7 +25,6 @@ I modernize legacy systems, build new products from scratch, and keep improving 
 | Product | What it is | My part |
 |---|---|---|
 | [uRebal](https://www.softpak.com/solutions/universal-rebalancer/) | Portfolio rebalancing and trading | Tech lead and architect of the backend modernization |
-| [uRebal Hub](https://www.softpak.com/solutions/urebal-hub/) | SaaS wealth-management platform for RIAs | API integration and release notes for the platform team |
 | [Advisor Sketchbook](https://partipris-invest.com/advisor-wealthdesign/) | Multi-tenant SaaS for financial advisors | Tech lead and co-architect from requirements to MVP |
 | [MARS](https://www.softpak.com/solutions/managed-accounts-rebalancing-system/) | Managed account rebalancing | Performance tuning and cloud migration |
 
